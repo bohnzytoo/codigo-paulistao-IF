@@ -1,8 +1,8 @@
 # Paulistao - Sistema de Campeonato de Futebol
 
 ## Integrantes
-- Nome 1
-- Nome 2
+- Lucas Bohn Franczak
+- Uilliam Theylor de Santos Fausto
 
 ## Descricao do sistema
 Gerencia um campeonato de pontos corridos (todos contra todos) com ate 6 times: cadastra, lista, busca, altera e exclui times, simula jogos com placar aleatorio e mostra a tabela de classificacao. Os dados ficam salvos em `dados.txt`.
@@ -45,4 +45,4 @@ Deixe o `dados.txt` na mesma pasta do programa. Se ele nao existir, o sistema in
 - Vetores de tamanho fixo (6 times e 15 jogos) em vez de memoria dinamica.
 
 ## Registro do uso de ferramentas de IA
-Usei o Claude (Anthropic) para gerar a primeira versao do codigo e dividir em modulos. (Escreva aqui o que voce adaptou e o que ja entendeu do codigo.)
+Foi utilizado o Claude. 
