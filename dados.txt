@@ -1,0 +1,9 @@
+4 4
+Corinthians 3 1 0 1
+Palmeiras 4 1 1 1
+Sao_Paulo 3 1 0 0
+Santos 1 0 1 1
+2 1 1 0
+3 0 4 5
+0 1 0 5
+1 3 5 5
