@@ -13,8 +13,6 @@ Ambiente: VS Code / terminal com GCC (ou onlinegdb.com adicionando todos os arqu
     gcc main.c times.c jogos.c arquivo.c -o paulistao
     ./paulistao        (no Windows: paulistao.exe)
 
-Deixe o `dados.txt` na mesma pasta do programa. Se ele nao existir, o sistema inicia com 4 times de exemplo.
-
 ## Modulos do projeto
 | Arquivo | Responsabilidade |
 |---------|------------------|
